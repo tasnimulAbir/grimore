@@ -1,0 +1,1 @@
+ THIS IS A MINI MODEL PROJECT FOR fairy tale text generation by me 
